@@ -1,0 +1,12 @@
+# Exemple simple en Python
+
+# Déclaration et affectation de variables
+x = 5
+y = 10
+somme = 0
+
+# Boucle for
+for i in range(0, y):
+    somme = somme + x  # affectation dans la boucle
+
+print("Le résultat est :", somme)
